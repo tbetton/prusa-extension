@@ -165,8 +165,9 @@ type snapshot struct {
 	// Cursor is the last event of the host's stream this module has handled,
 	// so a restart resumes where it stopped (see print_events.go).
 	Cursor string `json:"cursor,omitempty"`
-	// UnconfirmedReady holds the printers marked ready by hand, until the
-	// printer itself reports READY (see ready.go).
+	// UnconfirmedReady holds the printers that an earlier release marked ready
+	// by hand and that the printer has not confirmed. Nothing adds to it now
+	// (see ready.go).
 	UnconfirmedReady map[string]readyMarker `json:"plate_ready,omitempty"`
 	// AutoAdd names, for each printer whose uploads from PrusaSlicer join its
 	// queue by themselves, the person who asked for it.

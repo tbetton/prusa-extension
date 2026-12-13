@@ -23,7 +23,7 @@ The `sources` setting (default `prusa,polymaker`) chooses where filament presets
 ## Data
 
 - Source: the Prusa Research profile archive for PrusaSlicer 2.x, plus the sources above. The extension downloads it from `catalogue_url` and keeps the newest bundle in its data directory.
-- The extension reads the tools from the Materials extension (`GET /printers/{device}/tools`), or from the printer's own report when Materials does not follow the printer. It stores nothing about your printers.
+- The extension reads the tools from the Materials extension (`GET /printers/{device}/tools`), or from the printer's own report when Materials does not follow the printer. What you choose on a printer's tab is kept in the data directory, one file for each printer, in `state/`.
 - Not supported yet: LayerHub (its API needs an account), and PrusaSlicer 3, which uses a different, YAML-based profile format.
 
 The extension displays its interface and error messages in English.

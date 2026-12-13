@@ -40,7 +40,7 @@ The module keeps everything in one file, `queue.json`, in its data directory. `S
 - `jobs`: every job of every printer, in queue order.
 - `paused`: the printers whose queue is held.
 - `cursor`: the last host event handled, saved in the same write as the jobs it changed.
-- `plate_ready`: printers marked ready by hand until the printer itself confirms.
+- `plate_ready`: ready marks left by an earlier release that the printer has not confirmed yet. No new mark is written.
 - `auto_add`, `inbox_handled`, `inbox_folders`: the inbox (see below).
 
 Only the newest `keep_history` finished jobs of each printer are kept.

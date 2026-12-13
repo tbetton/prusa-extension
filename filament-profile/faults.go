@@ -55,14 +55,6 @@ var (
 		fault.RetryNever,
 		fault.ShowDetail,
 	))
-
-	// DownloadFailed is a catalogue that could not be fetched or read.
-	DownloadFailed = fault.Register(faultDomain, "DOWNLOAD_FAILED", http.StatusBadGateway, fault.Document(
-		"The Prusa profiles could not be downloaded",
-		"Check the server's connection and catalogue_url, then refresh.",
-		fault.RetryAllowed,
-		fault.ShowDetail,
-	))
 )
 
 // mustDomain builds the fault domain at start-up, and stops the process when
